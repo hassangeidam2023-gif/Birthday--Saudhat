@@ -17,55 +17,6 @@ body {
     text-align: center;
 }
 
-/* Tap screen */
-#startScreen {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 24px;
-    background: black;
-    z-index: 10;
-    cursor: pointer;
-}
-
-/* Messages */
-.message {
-    position: absolute;
-    left: 20px;
-    top: 30%;
-    font-size: 16px;
-}
-
-.line {
-    opacity: 0;
-    transform: translateY(20px);
-    animation: bounce 0.8s forwards;
-}
-
-@keyframes bounce {
-    0% { opacity: 0; transform: translateY(20px); }
-    50% { transform: translateY(-5px); }
-    100% { opacity: 1; transform: translateY(0); }
-}
-
-canvas {
-    position: absolute;
-    top: 0;
-    left: 0;
-}
-</style>
-</head>
-
-<body>
-
-<div id="startScreen">Tap to start ❤️</div>
-
-<canvas id="canvas"></canvas>
-
-<div class="message" id="msg"></div>
 
 <audio id="music" loop>
     <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
